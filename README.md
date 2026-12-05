@@ -1,12 +1,9 @@
 # <img src="https://surl.li/zaiagx" width="60px"> Hi there! I'm **Siddhanth Muddiah**
 
 
- a Data Science graduate specializing in data engineering, SQL data warehousing, and analytics. Feel free to explore my work or connect with me if you'd like to collaborate!
+A Data Science graduate building end-to-end data engineering and analytics projects. My projects range from designing an SQL data warehouses to performing exploratory data analysis (EDA) and advanced analysis.
 
-
-### Connect
-
-* **Email:** siddhanthmuddiah@gmail.com
+ **Email:** siddhanthmuddiah@gmail.com
 <!--
 **siddhanthmuddiah/siddhanthmuddiah** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
