@@ -1,4 +1,4 @@
-# <img src="https://surl.li/zaiagx" width="30px">Hi there! I'm **Siddhanth Muddiah**
+# <img src="https://surl.li/zaiagx" width="60px">Hi there! I'm **Siddhanth Muddiah**
 
 
  a Data Science graduate specializing in data engineering, SQL data warehousing, and analytics. Feel free to explore my work or connect with me if you'd like to collaborate!
