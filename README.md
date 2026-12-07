@@ -1,20 +1,13 @@
 # <img src="https://surl.li/zaiagx" width="60px"> Hi there! I'm **Siddhanth Muddiah**
 
 
-A Data Science graduate building end-to-end data engineering and analytics projects. My projects range from designing an SQL data warehouses to performing exploratory data analysis (EDA) and advanced analysis.
+A **Data Science graduate** building full-lifecycle projects spanning **data engineering** and **data analysis** to demonstrate hands-on skills across both domains, with a strong focus on data engineering.
 
- **Email:** siddhanthmuddiah@gmail.com
-<!--
-**siddhanthmuddiah/siddhanthmuddiah** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+* **Currently exploring:** Modern data architecture patterns and scalable warehousing beyond Medallion and Lakehouse models.
+* **Ask me about:** SQL data warehousing, ETL pipelines, exploratory data analysis (EDA), and advanced analytics.
 
-Here are some ideas to get you started:
+### ☕ Connect with me
+[![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:siddhanthmuddiah@gmail.com) 
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+# 💻 Tech Stack:
+![MicrosoftSQLServer](https://img.shields.io/badge/Microsoft%20SQL%20Server-CC2927?style=for-the-badge&logo=microsoft%20sql%20server&logoColor=white) ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white) ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![R](https://img.shields.io/badge/r-%23276DC3.svg?style=for-the-badge&logo=r&logoColor=white)
